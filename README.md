@@ -1,16 +1,17 @@
-## Hi there 👋
+### Hi there, I'm Sakil Ahmad 👋
 
-<!--
-**sakil-ahmad/sakil-ahmad** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a **Web Designer, WordPress Developer & Front-End Developer** based in **Sylhet, Bangladesh**, focused on building clean, responsive, and user-friendly websites.
 
-Here are some ideas to get you started:
+#### 🛠️ Tools & Technologies
+- **WordPress Ecosystem:** WordPress, Kadence, Astra, Elementor, WooCommerce, Spectra Blocks, Kadence Blocks
+- **Front-End & Web:** HTML5, CSS3, JavaScript, Responsive Web Design
+- **Workflow & Tools:** Git, GitHub, VS Code, Local WordPress Environments
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+#### 📌 What I'm Working On & Exploring
+- Building responsive web layouts, landing pages, and custom WordPress sites
+- Practicing modern front-end development and Git/GitHub workflows
+- Developing educational resources and digital content
+
+#### 📫 Connect With Me
+- **Location:** Sylhet, Bangladesh
+- **GitHub:** [github.com/sakil-ahmad](https://github.com/sakil-ahmad)
