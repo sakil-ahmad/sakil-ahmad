@@ -1,7 +1,6 @@
 <!-------------------- HEADER SECTION -------------------->
 <div align="center">
-<!-- ব্যানার ছবি না থাকলে নিচের img লাইনটি মুছে দিতে পারেন -->
-  <img src="YOUR_BANNER_IMAGE_URL" alt="Sakil Ahmad - WordPress Developer & Web Designer" border="0" />
+
   <br />
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=26&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=800&height=60&lines=Hi+There!+I'm+Sakil+Ahmad;WordPress+Developer+%26+Web+Designer;Building+Modern+%26+Interactive+Websites" alt="Typing SVG" />
 
