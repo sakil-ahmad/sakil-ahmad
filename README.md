@@ -1,19 +1,15 @@
 <!-------------------- HEADER SECTION -------------------->
-
 <div align="center">
-
-  <!-- ব্যানার ছবি না থাকলে নিচের img লাইনটি মুছে দিতে পারেন -->
+<!-- ব্যানার ছবি না থাকলে নিচের img লাইনটি মুছে দিতে পারেন -->
   <img src="YOUR_BANNER_IMAGE_URL" alt="Sakil Ahmad - WordPress Developer & Web Designer" border="0" />
   <br />
-
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=26&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=800&height=60&lines=Hi+There!+I'm+Sakil+Ahmad;WordPress+Developer+%26+Web+Designer;Building+Modern+%26+Interactive+Websites" alt="Typing SVG" />
 
   <h3 align="center">
     I help businesses and individuals build modern, responsive, and high-performing websites using WordPress, Kadence, Elementor, and custom Front-End code—focusing on clean design and real results.
   </h3>
   <br />
-
-  <p align="center">
+<p align="center">
     <a href="https://linkedin.com/in/your-linkedin" target="_blank" rel="noopener noreferrer">
       <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
     </a>
@@ -70,7 +66,8 @@
   </a>
   &nbsp;
   <a href="https://www.w3schools.com/css/" target="_blank" rel="noopener noreferrer">
-    <img src="https://skillicons.dev/icons?i=css" alt="CSS3" width="48" height="48" />
+    <img src="https://skillicons.dev/icons?i=css" alt="CSS3" width="48" height="48" <img width="1983" height="793" alt="c174fe7f-4836-4da2-b794-f45cf96b5e91" src="https://github.com/user-attachments/assets/1af7b71f-4e33-43d4-bb9a-26a7fe58c4c6" />
+/>
   </a>
   &nbsp;
   <a href="https://www.w3schools.com/js/" target="_blank" rel="noopener noreferrer">
